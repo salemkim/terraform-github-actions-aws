@@ -1,5 +1,3 @@
-# Configure the AWS provider
-provider "aws" {
+terraform {
     backend "s3" {}
 }
-
